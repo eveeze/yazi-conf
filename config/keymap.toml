@@ -1,0 +1,25 @@
+# Keymap Custom untuk Windows User
+
+# Tekan 'E' untuk membuka file/folder di VS Code
+[[mgr.prepend_keymap]]
+on   = [ "E" ]
+run  = 'shell "code %*"'
+desc = "Buka di VS Code"
+
+# Tekan 'g' lalu 'r' untuk membuka Windows Explorer
+[[mgr.prepend_keymap]]
+on   = [ "g", "r" ]
+run  = 'shell "explorer ."'
+desc = "Buka Windows Explorer"
+
+# Tekan 'g' lalu 'd' untuk pindah ke Drive D: (Sesuaikan jika punya drive lain)
+[[mgr.prepend_keymap]]
+on   = [ "g", "d" ]
+run  = "cd D:"
+desc = "Pindah ke Drive D"
+
+# Tekan 'g' lalu 'c' untuk kembali ke Drive C:
+[[mgr.prepend_keymap]]
+on   = [ "g", "c" ]
+run  = "cd C:"
+desc = "Pindah ke Drive C"
